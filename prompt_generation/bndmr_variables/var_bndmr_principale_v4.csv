@@ -1,0 +1,20 @@
+﻿Description;variable;type;multi_val;condition
+Patient adressé par;VS_Adresseur;code;true;
+Contexte de l'activité (Maladie Rare);VS_Contexte;code;False;
+Objectifs de l'activité (Maladie Rare);VS_Objectif;code;true;
+Professionnel de santé réalisant l’activité (Note : possibilité d’intervenants non professionnels de santé, ex. : kinésithérapeute);VS_Profession;code;true;
+Moment des premiers signes;VS_Age_signe;code;false;
+Cas sporadique ou familial;VS_Hérédité;code;false;
+Techniques sur lesquelles repose le diagnostic génétique;VS_Tests_génétique;code;true;
+Statut actuel du diagnostic;VS_statut_diag;code;false;
+Appréciation du diagnostic à l'entrée du centre;VS_Appréciation_diag;code;false;
+Issue de la grossesse;VS_Fin_grossesse;code;false;le texte décrit une grossesse de la patiente ou si le patient est le fœtus.
+Lien de parenté du patient(e) avec le premier cas diagnostiqué de la famille dans l'établissement;VS_Lien_parenté;code;false;des informations sur le premier cas diagnostiqué existent dans le texte clinique.
+Moment du diagnostic clinique;VS_Age_diag;code;false;le diagnostic est confirmé ou probable.
+Sexe du fœtus;VS_Genre_admin;code;false;le texte clinique mentionne explicitement le fœtus.
+Libellé diagnostic de la maladie rare;Nom principal Maladie rare;str;false;
+Sexe du patient;VS_Genre_admin;code;false;
+Date de naissance du patient;Date de naissance;str;false;
+Date d'activité du patient;Date d'activité;str;false;
+Age aux 1ers signes [Mois];Age aux 1ers signes [Mois];str;false;
+Age au diagnostic clinique [Mois];Age au diagnostic clinique [Mois];str;false;

@@ -1,0 +1,128 @@
+﻿variable;fr_concept;fr_definition;code;synonym
+VS_Objectif;diagnostic;Détermination de la nature d'une maladie ou d'une condition, ou distinction entre une maladie ou condition et une autre. L'évaluation peut être faite par un examen physique, des tests de laboratoire ou analogues, et peut être complétée par des programmes automatisés pour améliorer le processus de prise de décision.;DIA;évaluation diagnostique
+VS_Objectif;mise en place de la prise en charge;Définition des stratégies à adopter pour la prise en charge du patient (programme préventif ou thérapeutique).;PEC;actions de planification des soins et de résolution de problème
+VS_Objectif;suivi;L'activité s'inscrit dans le cadre d'un suivi programmé du patient.;SUI;rendez-vous de suivi
+VS_Objectif;conseil génétique;Aviser les familles des risques encourus d'anomalies à la naissance, pour qu'elles puissent prendre une décision réfléchie pour une grossesse en cours ou future.;CGE;-
+VS_Objectif;diagnostic prénatal;Détermination de la nature d'une condition pathologique ou de la maladie chez un embryon, fœtus postimplantatoire ou chez une femme enceinte.;DPR;-
+VS_Objectif;diagnostic préimplantatoire;Détermination de la nature d'une condition pathologique ou de la maladie dans un ovule, un zygote ou un blastocyste avant implantation. Une analyse cytogénétique permet de détecter la présence ou l'absence de maladie génétique.;DPI;FIV avec diagnostic génétique préimplantatoire
+VS_Objectif;prise en charge en urgence;Premiers soins ou autre intervention immédiate en cas d'accident ou d'état de santé exigeant des soins immédiats et un traitement avant même que les soins médicaux et chirurgicaux définitifs puissent être délivrés.;URG;intervention d'urgence
+VS_Objectif;acte médical;Actes médicaux, actes chirurgicaux, prescription…;ACT;procédure
+VS_Objectif;protocole de recherche;Activité réalisée en dehors du cadre habituel de la prise en charge du patient. Elle est réalisée dans le cadre d'un protocole de recherche (cohorte, essai clinique…);PRO;procédure en lien avec la recherche
+VS_Objectif;éducation thérapeutique;Enseignement ou formation des patients au sujet de leurs propres besoins de santé.;EDU;éducation
+VS_Objectif;consultation de transition enfant/adulte ;"Consultation réalisée pour préparer l’adolescent au transfert de son suivi 
+médical en service de soins d’adultes ";TRA;consultation pour préparer la transition enfant/adulte
+VS_Objectif;Rendu de résultat diagnostic génétique;-;RDG;informer un(e) patient(e) du diagnostic
+VS_Age_signe;Aucun signe à ce jour ou porteur sain;Il n'y a ni signes ni symptômes à ce jour ou le patient est porteur sain;NONE;-
+VS_Age_signe;anténatal;L'observation a été faite avant la naissance.;ANA;période fœtale
+VS_Age_signe;A la naissance;L'observation a été faite peu de temps après la naissance.;NAI;première période néonatal
+VS_Age_signe;postnatal;L'observation a été faite lorsque le patient a atteint un certain âge (mois, années).;PNA;période de la vie entre la naissance et la mort
+VS_Age_signe;Inconnu;Moment de l'observation inconnu.;UNK;indéterminé(e)
+VS_Appréciation_diag;absent;La maladie du patient n'a pas été diagnostiquée avant son entrée dans le centre. ;ABS;-
+VS_Appréciation_diag;non approprié ;Le diagnostic posé avant l'entrée du patient dans le centre semble erroné. Le diagnostic, les examens ou les observations actuelles le contredisent.;NAP;inadéquat
+VS_Appréciation_diag;approprié;Le diagnostic posé avant l'entrée du patient dans le centre semble en adéquation avec le diagnostic, les examens ou les observations actuelles. ;APP;adéquat
+VS_Contexte;consultation ;Visite faite par le patient dans un service de santé pour le diagnostic, le traitement, et le suivi de sa maladie.;CON;-
+VS_Contexte;consultation pluridisciplinaire;La consultation pluridisciplinaire est une consultation pendant laquelle le patient est vu (en même temps ou successivement) par  plusieurs professionnels de santé de différentes disciplines afin de permettre un meilleur suivi et une prise en charge complète.;CPD;-
+VS_Contexte;hôpital de jour ;Une prise en charge médicale multidisciplinaire concentrée sur une journée ou demi-journée, ne nécessitant pas une hospitalisation complète mais ne pouvant pas être effectuée en consultation externe.;HDJ;Hospitalisation de jour (HJ), HDJ
+VS_Contexte;hospitalisation traditionnelle ;L'admission d'un patient dans un hôpital pour un séjour de plus d'une journée.;HTR;-
+VS_Contexte;avis sur dossier en consultation;Au cours d'une consultation, le médecin rend un avis sur un dossier apporté par un proche du patient (le patient n'est pas présent).;ASD;-
+VS_Contexte;avis personnel d'expertise sur un dossier;Un professionnel médical sollicite l’avis d’un ou de plusieurs professionnels de santé en raison de leurs formations ou de leurs compétences particulières, sur la base des informations médicales liées à la prise en charge d’un patient  (le patient n'est pas présent). Cela comprend les avis par mail ou par téléphone.;EXP;Avis d'expertise sur un dossier
+VS_Contexte;RCP régionale ou locale - centre organisateur;Les réunions de concertation pluridisciplinaire (RCP) regroupent des professionnels de santé de différentes disciplines dont les compétences sont indispensables pour prendre une décision accordant aux patients la meilleure prise en charge en fonction de l’état de la science. Au cours des RCP, les dossiers des patients sont discutés de façon collégiale. La décision prise est tracée, puis est soumise et expliquée au patient. ;RCP;-
+VS_Contexte;RCP nationale ou européenne - centre participatif;Les réunions de concertation pluridisciplinaire (RCP) regroupent des professionnels de santé de différentes disciplines dont les compétences sont indispensables pour prendre une décision accordant aux patients la meilleure prise en charge en fonction de l’état de la science. Au cours des RCP, les dossiers des patients sont discutés de façon collégiale. La décision prise est tracée, puis est soumise et expliquée au patient. ;RCPN;-
+VS_Contexte;avis en salle;-;AES;-
+VS_Contexte;téléconsultation ;La téléconsultation a pour objet de permettre à un professionnel médical de donner une consultation à distance à un patient. Un professionnel de santé peut être présent auprès du patient et, le cas échéant, assister le professionnel médical au cours de la téléconsultation. [Décret n°2010-1229 du 19 octobre 2010 - art. 1];TLC;-
+VS_Contexte;autre contexte;L'activité de soin réalisée ne s'inscrit dans aucun des contextes cités plus haut.;A;-
+VS_statut_diag;En cours;Le diagnostic est en cours, en phase précoce d'investigation. Aucun résultat d'examen n'est encore revenu pour ce diagnostic. [niveau de confiance nul ou très faible];ONG;en cours d'exécution
+VS_statut_diag;Probable;L’hypothèse diagnostique est vraisemblable compte tenu des données disponibles. Cependant, l'ensemble des signes ou analyses nécessaires pour affirmer le diagnostic ne sont pas réunis pour qu'il puisse être confirmé à ce jour.[Suspicion];PRO;diagnostic probable
+VS_statut_diag;Confirmé;Le diagnostic posé a été confirmé par une méthode à préciser.;CON;diagnostic définitif
+VS_statut_diag;Indéterminé;Le médecin ne peut se prononcer sur le diagnostic. Cela peut être dû à l'absence ou l'indisponibilité d'examens diagnostiques ou à des examens non contributifs. L'investigation est terminée ou impossible à réaliser. Ou bien l'investigation ne permet pas de situer le diagnostic dans la nomenclature médicale actuelle.;UNK;équivoque
+VS_statut_diag;Apparenté non porteur;-;ANP;-
+VS_statut_diag;Réfuté;réfuté;REF;-
+VS_Hérédité;sporadique ;Aucun cas similaire à celui du patient n'a été identifié dans la famille.;SPO;-
+VS_Hérédité;familial;"L'atteinte observée sur le patient est une atteinte génétique. 
+Au moins un autre membre de la famille du patient présente la même atteinte.";FAM;-
+VS_Tests_génétique;Chromosomique (caryotype, FISH);Les techniques de cytogénétique conventionnelle (caryotype) ou de cytogénétique moléculaire (FISH)…;CHR;technique cytogénétique
+VS_Tests_génétique;ACPA;Analyse Chromosomique sur Puce à ADN;ARR;Analyse chromosomique sur puce à ADN
+VS_Tests_génétique;Analyse moléculaire ciblée (1 ou plusieurs gènes);méthode de séquençage permettant d’étudier un ou plusieurs gènes de manière ciblée;SCI;-
+VS_Tests_génétique;Analyse pangénomique;Méthodes de séquençage recherchant une anomalie sur une large portion du matériel génétique.;NGS;-
+VS_Tests_génétique;Autre méthode;Toute autre méthode biologique non citée plus haut.;A;Autre technique
+VS_Adresseur;venu de lui-même;Le patient a décidé de son propre chef de s'adresser au centre.;VLM;-
+VS_Adresseur;association de patients;Une association de patients a adressé le patient.;ASS;-
+VS_Adresseur;généraliste;Un généraliste a adressé le patient.;GNR;Médecin - Médecine Générale (SM)
+VS_Adresseur;pédiatre (ville);Un pédiatre de ville a adressé le patient.;PEV;Pédiatre ville
+VS_Adresseur;pédiatre (hôpital);Un pédiatre exerçant à l'hôpital a adressé le patient.;PEH;Pédiatre hôpital
+VS_Adresseur;centre de protection maternelle et infantile (PMI);Un centre de protection maternelle et infantile a adressé le patient.;PMI;Centre de protection maternelle et infantile, Protection Maternelle et Infantile (P.M.I.)
+VS_Adresseur;généticien;Un généticien a adressé le patient.;GEN;Médecin - Génétique médicale (C)
+VS_Adresseur;gynéco/obstétricien;Un gynéco/obstétricien a adressé le patient.;GYO;Médecin - Gynécologie médicale et Obstétrique (C)
+VS_Adresseur;autre spécialiste (ville/hôpital);Un autre spécialiste non cité dans cette liste a adressé le patient.;SPE;Autre spécialiste
+VS_Adresseur;centre de prise en charge (CAMSP, CMPP, SESSAD...);Un centre de prise en charge a adressé le patient (CAMSP, CMPP, SESSAD...).;CPC;Site de prise en charge
+VS_Adresseur;centre de dépistage / diagnostic prénatal ;Un centre de dépistage prénatal ou un centre pluridisciplinaire de diagnostic prénatal a adressé le patient.;CDP;Centre pluridisciplinaire de diagnostic prénatal
+VS_Adresseur;centre de référence maladies rares;Un centre de référence labellisé a adressé le patient;CRM;Centre de référence maladies rares (CRM)
+VS_Adresseur;centre de compétences maladies rares;Un centre de compétences labellisé a adressé le patient;CCM;Centre de compétences maladies rares (CCM)
+VS_Adresseur;autre;Tout autre réponse ne correspondant pas aux éléments de liste cités plus haut.;A;Autre personne
+VS_Profession;Profession médicale;médecin (toutes spécialités), clinicien, interne, CCA, praticien attaché, chirurgien, chirurgien-dentiste, sage-femme, …;MED;Médecin, Chirurgien-Dentiste, Sage-Femme
+VS_Profession;Assistante sociale;L'assistant (e) du service social a pour mission de faciliter les formalités à effectuer par les patients et leurs familles pour l’obtention de prestations et d’aides de tous types : administratives, sociales, financières. Il peut être amené à exercer dans des situations d’urgence : violences conjugales, enfant en danger…;ASS;Assistant de service social
+VS_Profession;Conseiller(e) en génétique;Le conseiller en génétique explique une maladie génétique à un patient. En étroite collaboration avec le médecin généticien qui traite le malade, ce spécialiste intervient pour lui présenter les risques éventuels de la transmission de la maladie à sa famille.;CEG;Conseiller en génétique
+VS_Profession;Coordonnateur de parcours de santé;-;CPS;Coordonnateur de parcours
+VS_Profession;Diététicien(ne);Spécialiste de la nutrition qui dispense des conseils nutritionnels, éduque et rééduque au plan nutritionnel les patients atteints de troubles du métabolisme ou de l’alimentation.;DIE;Diététicien
+VS_Profession;Enseignant en Activités Physiques Adaptées;-;APA;Equipe médico-sociale APA
+VS_Profession;Enseignant(e) spécialisé(e) ;L'enseignant spécialisé prépare et anime des formations pour des jeunes déficients (auditifs, visuels,..) en s'assurant de la progression pédagogique de chacun.;ESP;Educateur spécialisé
+VS_Profession;Ergothérapeute;L’ergothérapeute prévient et réduit les situations de handicap en maintenant les activités du quotidien de manière sécurisée, en tenant compte des habitudes de vie et de l’environnement du patient.;ERG;-
+VS_Profession;Infirmier;L’infirmier réalise des soins destinés à maintenir ou restaurer la santé de la personne malade. Il surveille l’état de santé des patients et coordonne les soins pendant leur hospitalisation et lors de leur sortie.;INF;-
+VS_Profession;Infirmier(ère) de pratiques avancées;-;IPA;Infirmier - Exercice infirmier en pratique avancée pathologies chroniques stabilisées (SI), Infirmier - Exercice infirmier en pratique avancée oncologie et hémato-oncologie (SI), Infirmier - Exerc. infirmier pratique avancée maladie rénale chroniq., dialyse, transp. rénale (SI), Infirmier - Exercice infirmier en pratique avancée santé mentale (SI), Infirmier - Exercice infirmier en pratique avancée urgences (SI)
+VS_Profession;Kinésithérapeute;Le masseur-kinésithérapeute réalise, de façon manuelle ou instrumentale, des actes de massage et de gymnastique médicale, dans le but de prévenir l’altération des capacités fonctionnelles, de concourir à leur maintien et, lorsqu’elles sont altérées, de les rétablir ou d’y suppléer.;KIN;Masseur-Kinésithérapeute
+VS_Profession;Orthophoniste;L'orthophoniste établit un bilan qui comprend le diagnostic orthophonique, les objectifs et le plan de soins. Il prévient, évalue et prend en charge, aussi précocement que possible, les troubles de la voix, de l'articulation, troubles de la communication, de la parole, de la déglutition oro-pharyngée ainsi que les troubles associés à la compréhension du langage oral et écrit et à son expression. Il dispense l'apprentissage d'autres formes de communication non verbale permettant de compléter ou de suppléer ces fonctions.;ORT;-
+VS_Profession;Orthoptiste;-;ORP;-
+VS_Profession;Pharmacien(ne);-;PHA;Pharmacien
+VS_Profession;Psychologue;Professionnel de la psychologie qui accompagne des patients dans les différentes phases de leur maladie. ;PSY;-
+VS_Profession;Psychomotricien(ne);Le psychomotricien aide les personnes souffrant de différents troubles psychomoteurs - c’est-à-dire confrontées à des difficultés psychologiques exprimées par le corps - en agissant sur leurs fonctions psychomotrices : difficultés d’attention, problèmes pour se repérer dans l’espace ou dans le temps…;PSM;Psychomotricien
+VS_Profession;Puéricultrice;-;PUE;Auxiliaire de puériculture
+VS_Profession;Administratif;-;ADM;Secrétariat médical
+VS_Profession;Technicien(ne) de laboratoire;-;LAB;Technicien de laboratoire médical
+VS_Profession;Attaché de recherche clinique;-;ARC;-
+VS_Profession;Technicien d’études clinique;-;TEC;-
+VS_Profession;Autre professionnel(le);Autres professionnels périmédicaux tels que audioprothésistes, pédicures-podologues, prothésistes et orthésistes, …;A;Autre professionnel
+VS_Fin_grossesse;Naissance;-;BIRTH;
+VS_Fin_grossesse;Interruption médicale de grossesse;-;IMG;Interruption médicale volontaire de grossesse [IVG dans le cadre légal], Avortement médical 
+VS_Fin_grossesse;Interruption spontanée de grossesse;-;ISG;Avortement spontané, Mort fœtale (de cause non précisée)
+VS_Age_diag;anténatal;L'observation a été faite avant la naissance.;ANA;période fœtale
+VS_Age_diag;A la naissance;L'observation a été faite peu de temps après la naissance.;NAI;première période néonatale
+VS_Age_diag;néonatal (via dépistage);L'observation a été faite peu de temps après la naissance via dépistage néonatal;DPN;dépistage néonatal
+VS_Age_diag;postnatal;L'observation a été faite lorsque le patient a atteint un certain âge (mois, années).;PNA;période de la vie entre la naissance et la mort
+VS_Age_diag;Inconnu;Moment de l'observation inconnu.;UNK;indéterminé(e)
+VS_Age_diag;postmortem;L'observation a été faite après le décès du patient.;PMO;période postmortem
+VS_Lien_parenté;Frère;Le patient et le propositus ont les mêmes parents biologiques.  ;NBRO;Frère biologique
+VS_Lien_parenté;Soeur                                                       ;La patiente et le propositus ont les mêmes parents biologiques. ;NSIS;Soeur biologique
+VS_Lien_parenté;Père;Le patient a engendré le propositus. ;NFTH;Père biologique
+VS_Lien_parenté;Mère                                                  ;La patiente a engendré le propositus.;NMTH;Mère biologique
+VS_Lien_parenté;Fils;Le patient a été engendré par le propositus.;SON;Fils biologique
+VS_Lien_parenté;Fille;La patiente a été engendrée par le propositus.;DAU;Fille biologique
+VS_Lien_parenté;Petit-fils;Le patient est le fils d'un enfant du propositus.;GRNDSON;-
+VS_Lien_parenté;Petite-fille                                                             ;La patiente est la fille d'un enfant du propositus.;GRNDDAU;-
+VS_Lien_parenté;Demi-frère;Le patient partage avec le propositus un seul parent biologique.;HBRO;-
+VS_Lien_parenté;Demi-sœur;La patiente partage avec le propositus un seul parent biologique.;HSIS;-
+VS_Lien_parenté;Oncle Paternel;Le patient est le frère biologique du père biologique du propositus.;PUNCLE;-
+VS_Lien_parenté;Oncle Maternel;Le patient est le frère biologique de la mère biologique du propositus.;MUNCLE;-
+VS_Lien_parenté;Tante paternelle;La patiente est la sœur biologique du père biologique du propositus.;PAUNT;-
+VS_Lien_parenté;Tante maternelle;La patiente est la sœur biologique de la mère biologique du propositus.;MAUNT;-
+VS_Lien_parenté;Cousin(e)  paternel(le)                                                                                                                                                                             ;"Le (la) patient (e) est le (la) cousin(e) paternel(le) du propositus.
+Le (la) patient (e) est un membre de la famille du propositus (lien biologique) partageant avec lui un ailleul commun du côté paternel du propositus (un grand-parent par exemple)";PCOUSN;Cousin (paternel)
+VS_Lien_parenté;Cousin(e) maternel(le);"Le (la) patient (e) est le (la) cousin(e) maternel(le) du propositus.
+Le (la) patient (e) est un membre de la famille du propositus (lien biologique) partageant avec lui un ailleul commun du côté maternel du propositus (un grand-parent par exemple)";MCOUSN;Cousin (maternel)
+VS_Lien_parenté;Neveu;Le patient est le fils biologique du frère ou de la sœur biologique du propositus.;NEPHEW;-
+VS_Lien_parenté;Nièce;La patiente est la fille biologique du frère ou de la sœur biologique du propositus.;NIECE;-
+VS_Lien_parenté;Grand-père paternel;Le patient est le père biologique du père biologique du propositus.;PGRFTH;-
+VS_Lien_parenté;Grand-mère paternelle;La patiente est la mère biologique du père biologique du propositus.;PGRMTH;-
+VS_Lien_parenté;Grand-père maternel                         ;Le patient est le père biologique de la mère biologique du propositus.;MGRFTH;-
+VS_Lien_parenté;Grand-mère maternelle   ;La patiente est la mère biologique de la mère biologique du propositus.;MGRMTH;-
+VS_Lien_parenté;Conjoint Conjointe;Le (la) patient (e) et le propositus sont des partenaires partageant leurs vies (mariage, PACS, union libre…);SIGOTHR;Concubin(e) ou partenaire PACS
+VS_Lien_parenté;Conjoint Conjointe;Le (la) patient (e) et le propositus sont des partenaires partageant leurs vies (mariage, PACS, union libre…);SIGOTHR;Epoux
+VS_Lien_parenté;Conjoint Conjointe;Le (la) patient (e) et le propositus sont des partenaires partageant leurs vies (mariage, PACS, union libre…);SIGOTHR;Epouse
+VS_Lien_parenté;Autre;Toute autre relation ne correspondant pas aux éléments de liste cités plus haut;A;Autre membre de la famille
+VS_Genre_admin;féminin;La patient est de sexe féminin;F;-
+VS_Genre_admin;masculin;Le patient est de sexe masculin;M;-
+VS_Genre_admin;inconnu;Le patient est de sexe inconnu ;UNK;-
+Nom principal Maladie rare;;;;
+Date de naissance;;;;
+Date d'activité;;;;
+Age aux 1ers signes [Mois];;;;
+Age au diagnostic clinique [Mois];;;;

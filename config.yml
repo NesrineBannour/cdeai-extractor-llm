@@ -1,0 +1,32 @@
+llm:
+  model_name: qwen2.5:72b-instruct-q8_0_32k0
+  reasoning: False
+  api_key: "EMPTY" 
+  api_base: http://127.0.0.1:11434  # Ollama OpenAI-compatible endpoint
+  temperature: 0.0
+  top_p: 1
+  max_tokens: 2000
+  max_retries: 2
+  timeout: 300
+
+prompts:
+  system_message: "Vous êtes un assistant de recherche clinique."
+  # Ask the model to give his confidence about his answer
+  include_confidence: True
+  # Whether to prompt all variables or not
+  prompt_all_variables: True
+
+pipeline:
+  json_variables_file: "prompt_generation/Variables_gluco.json"
+  #json_variables_file: "prompt_generation/Variables_bndmr.json"
+  prompts_dir: "prompt_generation/generated_prompts_gluco"
+  #prompts_dir: "prompt_generation/generated_prompts_bndmr"
+  extraction_output: "extraction_results/"
+  extraction_logs: "extraction_logs/"
+  data_dir: "data/dev_set/"
+  include_possible_values_list: True
+
+induced_variables:                # Comment its values if no induced variables (for RD-CDE extraction)
+  Exposition_aux_glucocorticoides:
+      - Cushing_endogene
+      - Cushing_exogene
