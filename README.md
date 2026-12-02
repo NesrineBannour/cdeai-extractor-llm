@@ -4,7 +4,7 @@
 
 This repository provides the implementation of a practical methodology that automatically converts expert-defined variable specifications into prompts for zero-shot extraction from French real-world clinical reports.
 
-It was developed within the **[CDE.AI](https://francecohortes.org/cohortes/annuaire-des-cohortes/CDEai)** project , which aims to automatically pre-fill two structured clinical data collections from French patient records: the Rare Diseases Common Data Elements (RD-CDE) supporting the BNDMR registry and aligned with European Reference Network (ERN) standards; and the Glucocorticoid Common Data Elements (GC-CDE), developed to characterize glucocorticoid exposure and associated complications in patients with rare diseases.
+It was developed at **[Imagine Institute](https://www.institutimagine.org/en)** within the **[CDE.AI](https://francecohortes.org/cohortes/annuaire-des-cohortes/CDEai)** project , which aims to automatically pre-fill two structured clinical data collections from French patient records: the Rare Diseases Common Data Elements (RD-CDE) supporting the BNDMR registry and aligned with European Reference Network (ERN) standards; and the Glucocorticoid Common Data Elements (GC-CDE), developed to characterize glucocorticoid exposure and associated complications in patients with rare diseases.
 
 ---
 
