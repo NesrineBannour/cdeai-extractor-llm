@@ -3,7 +3,11 @@ package = true
 [project]
 name = "cdeai-extractor"
 version = "0.1.0"
-description = "Add your description here"
+description = "Scalable zero-shot information extraction from French clinical text using LLMs:  From expert specifications to automated prompts."
+authors = [
+    { name = "Nesrine Bannour - Institut Imagine"}
+]
+licence = {file = "LICENSE"}
 readme = "README.md"
 requires-python = ">=3.11"
 dependencies = [
